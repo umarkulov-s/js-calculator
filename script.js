@@ -52,12 +52,14 @@ if (a == "") {
     alert("ism juda qisqa")
     
 }
+
 var text = prompt("Nima uchun aynan shu universitetni tanladingiz?").trim();
 
 
 // if (text.length < 20 ) {
 //     alert("Maqsadingizni ko'proq sozlar bilan tushintiring")
 // }
+
 var last = prompt("Soz kiriting").trim();
 let part = text.replaceAll(last , "alicode").trim();
 console.log(part.toLowerCase());
