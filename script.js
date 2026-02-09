@@ -50,6 +50,7 @@ if (a == "") {
 
  if(a.length <3 ) {
     alert("ism juda qisqa")
+    
 }
 var text = prompt("Nima uchun aynan shu universitetni tanladingiz?").trim();
 
