@@ -44,25 +44,35 @@
 
 
 var a = prompt("ismingizni kiriting").trim();
+
 if (a == "") {
+
     alert("ism kiritilmadi!");
+
 }
 
  if(a.length <3 ) {
+
     alert("ism juda qisqa")
     
 }
+else {
 
-var text = prompt("Nima uchun aynan shu universitetni tanladingiz?").trim();
+    var text = prompt("Nima uchun aynan shu universitetni tanladingiz?").trim();
+    
+    
+    // if (text.length < 20 ) {
 
+    // }
+    
+    var last = prompt("Soz kiriting").trim();
 
-// if (text.length < 20 ) {
-//     alert("Maqsadingizni ko'proq sozlar bilan tushintiring")
-// }
+    let part = text.replaceAll(last , "alicode").trim();
 
-var last = prompt("Soz kiriting").trim();
-let part = text.replaceAll(last , "alicode").trim();
-console.log(part.toLowerCase());
+    console.log(part.toLowerCase());
+    
+    
+}
 
 
 
